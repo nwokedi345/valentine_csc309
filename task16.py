@@ -88,7 +88,7 @@ with st.sidebar:
 st.markdown(f"""
     <div class="header-box">
         <h1 class="main-title">SPEECH TO TEXT - TASK 16</h1>
-        <p style="color: #8B949E;">USER: Okoro Kelechi Clinton | MATRIC: 20231398292</p>
+        <p style="color: #8B949E;">USER: Orji Valentine Oluebube | MATRIC: 20231398292</p>
     </div>
     """, unsafe_allow_html=True)
 
